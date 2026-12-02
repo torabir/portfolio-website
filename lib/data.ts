@@ -133,7 +133,7 @@ export const projectsData = [
       "Wordle × Balatro word game, and a hands-on DevOps project: Docker, CI/CD, nginx on a VPS, health checks and monitoring.",
     tags: ["Docker", "CI/CD", "nginx", "Linux VPS", "React", "Supabase"],
     imageUrl: cardsandwords,
-    href: "https://birkelandboss.no",
+    href: "https://github.com/GoshDaymStudios/word-card-game",
     links: [],
   },
   {
